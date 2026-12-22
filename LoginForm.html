@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginForm</title>
+    <link rel="stylesheet" href="Assets/CSS/root.css">
+    <style>
+        body {
+            background-color: rgba(244, 246, 247, 0.438);
+        }
+
+        .ParentContainer {
+            width: 90%;
+            background-color: white;
+            max-width: 460px;
+            margin: 50px auto;
+            /* padding: 15px ; */
+            box-shadow: 0px 0px 12px 0px #ddd;
+        }
+
+        input[type=text],
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(219, 216, 216, 0.564);
+            background: transparent;
+            border-radius: 5px;
+            cursor: pointer;
+            outline: 0;
+
+        }
+
+        input:focus {
+            border: 1px solid blue;
+        }
+
+        button {
+            background-color: blue;
+            color: #fff;
+
+            &:hover {
+                opacity: 0.8;
+            }
+        }
+
+        a {
+            display: block;
+            text-decoration: none;
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background-color: rgba(0, 0, 255, 0.884);
+            padding: 20px;
+            text-align: center;
+            margin: 0;
+            color: #fff;
+
+        }
+
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        form {
+            padding:50px 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="ParentContainer">
+        <form action="">
+            <h1>Welcome Back!</h1>
+
+
+            <label for="email/phone">Email/Phone</label>
+            <input type="text" name="email/phone" id="email/phone" placeholder="Enteryouremail@icloud.com">
+
+            <label for="Pswd">Password</label>
+            <input type="text" name="Pswd" id="Pswd" placeholder="Enter your password">
+            <button>Submit</button>
+            <a href="registration.html">Register Now!</a>
+        </form>
+
+
+        <footer class="footer">
+            <p>doobleTech. <br>
+                Master Digital Skills for Tommorow's innovation.
+            </p>
+        </footer>
+    </div>
+
+</body>
+
+</html>
